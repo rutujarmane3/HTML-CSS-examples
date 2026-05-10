@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Center a Div - CSS Methods</title>
+    <style>
+        .center-flex {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            border: 2px dashed #4CAF50;
+            margin-bottom: 20px;
+        }
+        .center-grid {
+            display: grid;
+            place-items: center;
+            height: 200px;
+            border: 2px dashed #2196F3;
+            margin-bottom: 20px;
+        }
+        .center-margin {
+            width: 200px;
+            margin: 0 auto;
+            border: 2px dashed #FF9800;
+            height: 100px;
+            text-align: center;
+            line-height: 100px;
+        }
+        .inner {
+            background: #eee;
+            padding: 20px 40px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h2>5. How do you center a div using CSS?</h2>
+    <p>Common methods include using Flexbox (<code>display: flex; justify-content: center; align-items: center;</code>), Grid (<code>display: grid; place-items: center;</code>), or margins (<code>margin: 0 auto;</code> for horizontal centering of block elements).</p>
+
+    <h3>Flexbox Method</h3>
+    <div class="center-flex">
+        <div class="inner">Centered with Flexbox</div>
+    </div>
+
+    <h3>Grid Method</h3>
+    <div class="center-grid">
+        <div class="inner">Centered with Grid</div>
+    </div>
+
+    <h3>Margin Auto Method (Horizontal)</h3>
+    <div class="center-margin">
+        Centered with margin: 0 auto
+    </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CSS Position Values Explained</title>
+	<style>
+		body { font-family: Arial, sans-serif; margin: 40px; background: #f9f9f9; color: #222; }
+		h1 { color: #2a7ae2; }
+		.position-section { background: #fff; border-radius: 8px; box-shadow: 0 2px 8px #0001; margin-bottom: 24px; padding: 24px; }
+		.example { margin: 16px 0; padding: 12px; background: #f0f4fa; border-left: 4px solid #2a7ae2; position: relative; min-height: 80px; }
+		code { background: #eee; padding: 2px 6px; border-radius: 4px; }
+		.static-box { background: #b3c6ff; padding: 10px; }
+		.relative-box { background: #ffd699; padding: 10px; position: relative; left: 30px; top: 10px; }
+		.absolute-container { position: relative; height: 100px; background: #eee; }
+		.absolute-box { background: #ffb3b3; padding: 10px; position: absolute; right: 10px; top: 10px; }
+		.fixed-box { background: #b3ffb3; padding: 10px; position: fixed; bottom: 20px; right: 20px; z-index: 10; }
+		.sticky-container { height: 120px; overflow-y: auto; background: #eee; }
+		.sticky-box { background: #e0b3ff; padding: 10px; position: sticky; top: 0; }
+	</style>
+</head>
+<body>
+	<h1>CSS Position Values Explained</h1>
+	<div class="position-section" style="color: #2a7ae2;">
+		<h2>1. <code>static</code> (Default)</h2>
+		<p>This is the <strong>default</strong> position. Elements are placed in the normal document flow.</p>
+		<div class="example">
+			<div class="static-box">This box is <code>position: static</code> (default)</div>
+		</div>
+	</div>
+	<div class="position-section">
+		<h2>2. <code>relative</code></h2>
+		<p>Element is shifted <strong>relative to its normal position</strong> using <code>top</code>, <code>left</code>, <code>right</code>, or <code>bottom</code>.</p>
+		<div class="example">
+			<div class="relative-box">This box is <code>position: relative; left: 30px; top: 10px;</code></div>
+		</div>
+	</div>
+	<div class="position-section">
+		<h2>3. <code>absolute</code></h2>
+		<p>Element is positioned <strong>relative to the nearest positioned ancestor</strong> (not static). If none, it uses the document body.</p>
+		<div class="example absolute-container">
+			<div class="absolute-box">This box is <code>position: absolute; right: 10px; top: 10px;</code></div>
+		</div>
+	</div>
+	<div class="position-section">
+		<h2>4. <code>fixed</code></h2>
+		<p>Element is <strong>locked to the viewport</strong> and stays in place when scrolling.</p>
+		<div class="example" style="height: 120px;">
+			<div class="fixed-box">This box is <code>position: fixed; bottom: 20px; right: 20px;</code></div>
+			<span>Scroll the page to see the green box stay fixed.</span>
+		</div>
+	</div>
+	<div class="position-section">
+		<h2>5. <code>sticky</code></h2>
+		<p>Element <strong>toggles between relative and fixed</strong> based on scroll position. It acts as <code>relative</code> until it reaches a defined offset, then becomes <code>fixed</code>.</p>
+		<div class="example sticky-container" style="height: 100px;">
+			<div class="sticky-box">This box is <code>position: sticky; top: 0;</code></div>
+			<div style="height: 120px;">Scroll inside this area to see the purple box stick to the top.</div>
+		</div>
+	</div>
+</body>
+</html>

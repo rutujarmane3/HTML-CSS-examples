@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visibility, Display, and Opacity</title>
+    <style>
+        .example {
+            margin: 10px 0;
+            padding: 20px;
+            background: #e0f7fa;
+            border: 2px solid #00bcd4;
+            border-radius: 6px;
+            width: 300px;
+        }
+        .hidden {
+            visibility: hidden;
+        }
+        .none {
+            display: none;
+        }
+        .opacity {
+            opacity: 0;
+        }
+        .label {
+            font-weight: bold;
+            color: #00796b;
+        }
+    </style>
+</head>
+<body>
+    <h2>8. What is the difference between <code>visibility: hidden</code>, <code>display: none</code> &amp; <code>opacity: 0</code>?</h2>
+    <p>
+        <code>display: none</code> removes the element from the document flow completely.<br>
+        <code>visibility: hidden</code> hides it but leaves the empty space.<br>
+        <code>opacity: 0</code> makes it fully transparent but still interactive and takes up space.
+    </p>
+
+    <div class="label">Normal (Visible):</div>
+    <div class="example">I am visible</div>
+
+    <div class="label">visibility: hidden</div>
+    <div class="example hidden">You can't see me, but I take up space.</div>
+
+    <div class="label">display: none</div>
+    <div class="example none">You can't see me, and I take up no space.</div>
+
+    <div class="label">opacity: 0</div>
+    <div class="example opacity">You can't see me, but I am still here and clickable!</div>
+</body>
+</html>
